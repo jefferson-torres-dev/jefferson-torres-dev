@@ -4,7 +4,7 @@
 
 Tenho mais de cinco anos de experiência no desenvolvimento de aplicativos e sites. Crio soluções digitais voltadas às necessidades de cada negócio, unindo criatividade e implementação técnica.
 
-[LinkedIn](https://www.linkedin.com/in/jefferson-torres-dev/) · [E-mail](mailto:jeffersontorres1992@hotmail.com)
+[LinkedIn](https://www.linkedin.com/in/dev-jefferson-torres/) · [E-mail](mailto:jeffersontorres1992@hotmail.com)
 
 ## Tecnologias e experiência
 
