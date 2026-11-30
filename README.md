@@ -45,4 +45,4 @@ Os códigos dos projetos comerciais são privados. Os estudos de caso apresentam
 Entre em contato para conversar sobre seu projeto:
 
 - **E-mail:** [jeffersontorres1992@hotmail.com](mailto:jeffersontorres1992@hotmail.com)
-- **LinkedIn:** [Jefferson Torres](https://www.linkedin.com/in/jefferson-torres-dev/)
+- **LinkedIn:** [Jefferson Torres](https://www.linkedin.com/in/dev-jefferson-torres/)
